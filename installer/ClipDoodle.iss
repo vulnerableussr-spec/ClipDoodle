@@ -4,7 +4,7 @@
 #define AppExeName "ClipDoodle.exe"
 
 [Setup]
-AppId={{7CBA5B3A-21E4-4D18-AB89-CLIPDOODLE0001}
+AppId={{7CBA5B3A-21E4-4D18-AB89-6C1D00D10001}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppPublisher={#AppPublisher}
